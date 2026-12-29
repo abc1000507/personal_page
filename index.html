@@ -84,6 +84,12 @@
     .card .num { color: var(--gold); font-size: .78rem; letter-spacing: .15em; }
     .card h3 { margin: 20px 0 8px; font-size: 1.2rem; }
     .card p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 0 0 24px; }
+    .photo-card { margin: 0; position: relative; min-height: 250px; overflow: hidden; border-radius: 18px; border: 1px solid var(--line); background: var(--panel); }
+    .photo-card img { width: 100%; height: 290px; object-fit: cover; display: block; filter: saturate(.78); }
+    .photo-card figcaption { position: absolute; inset: auto 0 0; padding: 38px 22px 18px; background: linear-gradient(transparent, rgba(8,13,18,.94)); display: flex; flex-direction: column; }
+    .photo-card figcaption strong { font-size: 1.15rem; }
+    .photo-card figcaption span { color: #e5ad55; font-size: .85rem; }
     .skill {
       display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: stretch;
     }
@@ -112,6 +118,8 @@
       .cards { grid-template-columns: 1fr; }
       .card { min-height: auto; }
       .skill { grid-template-columns: 1fr; }
+      .photo-grid { grid-template-columns: 1fr; }
+      .photo-card img { height: 240px; }
       section { padding: 42px 0; }
     }
     @media (max-width: 420px) {
@@ -143,7 +151,7 @@
           <div class="hero-meta">
             <span class="pill">生日｜05.07</span>
             <span class="pill">個人介紹</span>
-            <span class="pill">保持熱情・做自己</span>
+            <span class="pill">用熱情走出自己的路</span>
           </div>
         </div>
         <div class="visual" aria-label="林書瀚姓名視覺設計">
@@ -189,6 +197,16 @@
           </div>
           <span class="eyebrow">努力累積的成果</span>
         </div>
+        <div class="photo-grid">
+          <figure class="photo-card">
+            <img src="https://images.unsplash.com/photo-1455390582262-044c ocurre?auto=format&fit=crop&w=1100&q=85" alt="硬筆書法與手寫字練習" loading="lazy">
+            <figcaption><strong>專注每一筆</strong><span>硬筆書法</span></figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1100&q=85" alt="舞台燈光與慶祝氛圍，象徵得獎時刻" loading="lazy">
+            <figcaption><strong>努力獲得肯定</strong><span>第一名・榮耀時刻</span></figcaption>
+          </figure>
+        </div>
         <div class="skill">
           <div class="skill-main">
             <div class="eyebrow">專長項目</div>
@@ -217,7 +235,7 @@
         </div>
       </section>
 
-      <div class="quote">「認真做好喜歡的事，也別忘了享受生活中的每一段精彩。」</div>
+      <div class="quote">「用熱情走出自己的路，用實力寫下每一份精彩。」</div>
     </main>
 
     <footer>
