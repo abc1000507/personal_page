@@ -109,6 +109,23 @@
       margin: 45px 0 75px; padding: 28px 32px; border-left: 3px solid var(--gold);
       background: rgba(255,255,255,.035); color: #d8d5cd; font-size: 1.05rem;
     }
+    .signature-line {
+      display: inline-block;
+      transform-origin: center;
+      animation: flip-scale-down-hor 1.1s cubic-bezier(.23,1,.32,1) both;
+      animation-delay: .2s;
+      color: var(--gold);
+      font-weight: 900;
+      letter-spacing: .06em;
+    }
+    @keyframes flip-scale-down-hor {
+      0% { transform: scale(1) rotateX(0); opacity: 1; }
+      50% { transform: scale(.45) rotateX(90deg); opacity: .35; }
+      100% { transform: scale(1) rotateX(180deg); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signature-line { animation: none; }
+    }
     footer { border-top: 1px solid rgba(255,255,255,.08); padding: 25px 0 35px; color: var(--muted); font-size: .82rem; }
     footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
     @media (max-width: 760px) {
@@ -235,7 +252,7 @@
         </div>
       </section>
 
-      <div class="quote">「用熱情走出自己的路，用實力寫下每一份精彩。」</div>
+      <div class="quote"><span class="signature-line">「大風吹倒梧桐樹，我叫書瀚你記住！」</span></div>
     </main>
 
     <footer>
